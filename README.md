@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Tharwat
+# Hey there! 👋 I'm Mohamed Tharwat
 
 Welcome to my corner of GitHub! I'm a passionate developer who loves turning ideas into code. Whether it's building intelligent systems, creating mobile apps, or solving puzzles with Python – I'm always up for a challenge.
 
@@ -14,7 +14,7 @@ I work with **Machine Learning**, **Mobile Development**, and **Python Programmi
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **[Task Manager](https://github.com/Tharwat15/Task_Manager)** | A full-featured mobile app for managing your daily tasks efficiently | Dart |
+| **[Task Manager](https://github.com/Tharwat15/Task_Manager)** | A mobile app for managing your daily tasks efficiently | Dart |
 | **[M&M Detection](https://github.com/Tharwat15/M-M-Detection-Project)** | Machine learning project for image recognition and classification | Python, ML |
 | **[Movie Recommender](https://github.com/Tharwat15/Movie-Recommender)** | Smart recommendation engine that suggests movies based on your preferences | Python, Data Science |
 | **[Recipe Recommender](https://github.com/Tharwat15/Recipe-Recommender)** | Intelligent system to discover recipes tailored to your taste | Python, Data Science |
