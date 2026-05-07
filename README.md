@@ -1,12 +1,12 @@
 # Hey there! 👋 I'm Mohamed Tharwat
 
-Welcome to my corner of GitHub! I'm a passionate developer who loves turning ideas into code. Whether it's building intelligent systems, creating mobile apps, or solving puzzles with Python – I'm always up for a challenge.
+Welcome to my corner of GitHub! I'm a passionate developer who loves turning ideas into code. Whether it's building intelligent systems, creating mobile apps, or solving puzzles with Python – I'm here to learn, grow, and create amazing things!
 
 ---
 
 ## 🎯 What I Do
 
-I work with **Machine Learning**, **Mobile Development**, and **Python Programming** to build cool projects that solve real problems. Currently exploring opportunities as a **Web Developer** or **Mobile App Developer**.
+I work with **Machine Learning**, **Mobile Development**, and **Python Programming** to build cool projects that solve real problems. Currently exploring opportunities as a **Web Developer** or **Machine Learning Engineer**.
 
 ---
 
@@ -37,6 +37,7 @@ Interests:     Web Development, Mobile Apps, AI/ML
 ## 🎓 What I'm Learning
 
 Always exploring new technologies and improving my craft. Currently diving deeper into:
+- **MERN Stack** - MongoDB, Express, React, Node.js
 - Full-stack web development
 - Advanced mobile app architecture
 - Cloud technologies
